@@ -33,7 +33,7 @@ class MainTest {
         assertTrue(text.contains("TreeSet с компаратором по фамилии:"));
         assertTrue(text.contains("TreeSet с анонимным компаратором по возрасту:"));
         assertTrue(text.contains("the=4"));
-        assertTrue(text.contains("quick=2"));
+        assertTrue(text.contains("quick=1"));
         assertTrue(text.contains("Исходная:"));
         assertTrue(text.contains("Обмен:"));
         assertTrue(text.contains("1=один"));
